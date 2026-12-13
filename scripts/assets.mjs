@@ -14,20 +14,20 @@ const head = Buffer.alloc(22); head.writeUInt16LE(0, 0); head.writeUInt16LE(1, 2
 head.writeUInt8(32, 6); head.writeUInt8(32, 7); head.writeUInt16LE(1, 10); head.writeUInt16LE(32, 12); head.writeUInt32LE(png.length, 14); head.writeUInt32LE(22, 18);
 fs.writeFileSync('public/favicon.ico', Buffer.concat([head, png])); fs.unlinkSync('public/favicon-32.png');
 
-// OG 1200x630: aurora-like gradient, brand, headline, a row of portfolio works
-const works = ['graff-street', 'nicma', 'street-feat', 'elena-tikhonova', 'black-price'];
+// OG 1200x630: aurora-like gradient, brand, headline, a row of portfolio avatars in circles
+const works = ['euro-trails', 'glistio', 'polo-gifts', 'chat-fobii', 'murrley'];
 const circles = await Promise.all(works.map(async (w) => {
-  const mask = Buffer.from('<svg width="176" height="176"><rect width="176" height="176" rx="28"/></svg>');
+  const mask = Buffer.from('<svg width="176" height="176"><circle cx="88" cy="88" r="88"/></svg>');
   return sharp(`public/works/${w}.webp`).resize(176, 176).composite([{ input: mask, blend: 'dest-in' }]).png().toBuffer();
 }));
 const bg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><defs>
 <radialGradient id="a" cx=".15" cy="1.1" r="1"><stop offset="0" stop-color="#9b1530"/><stop offset=".55" stop-color="#3a0812"/><stop offset="1" stop-color="#050303"/></radialGradient>
 <radialGradient id="b" cx=".95" cy="1.2" r=".8"><stop offset="0" stop-color="#5a0b18" stop-opacity=".9"/><stop offset="1" stop-color="#050303" stop-opacity="0"/></radialGradient></defs>
 <rect width="1200" height="630" fill="url(#a)"/><rect width="1200" height="630" fill="url(#b)"/>
-${mark(72, 64, 52)}<text x="112" y="104" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#fff">vkdizy</text>
-<text x="72" y="214" font-family="Segoe UI, Arial, sans-serif" font-size="68" font-weight="600" fill="#fff" letter-spacing="-1.5">Оформление группы</text>
-<text x="72" y="294" font-family="Segoe UI, Arial, sans-serif" font-size="68" font-weight="600" fill="#fff" letter-spacing="-1.5">ВКонтакте</text>
-<text x="72" y="350" font-family="Consolas, monospace" font-size="22" fill="#ffffff" fill-opacity=".7">обложка · аватарка · меню — заказ в Telegram</text>
+${mark(72, 64, 52)}<text x="112" y="104" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#fff">tgdizy</text>
+<text x="72" y="214" font-family="Segoe UI, Arial, sans-serif" font-size="68" font-weight="600" fill="#fff" letter-spacing="-1.5">Дизайн аватарки</text>
+<text x="72" y="294" font-family="Segoe UI, Arial, sans-serif" font-size="68" font-weight="600" fill="#fff" letter-spacing="-1.5">для Telegram-канала</text>
+<text x="72" y="350" font-family="Consolas, monospace" font-size="22" fill="#ffffff" fill-opacity=".7">каналы · чаты · боты — заказ в Telegram</text>
 </svg>`;
 await sharp(Buffer.from(bg)).composite(circles.map((c, i) => ({ input: c, left: 72 + i * 200, top: 400 }))).png({ compressionLevel: 9 }).toFile('public/og.png');
 console.log('assets ok');
