@@ -10,7 +10,7 @@
   --dim: #9b9a9a;
   --accent: #0077ff;
   --accent-deep: #0b2f7a;
-  --accent-2: #a3e635;
+  --accent-2: #ff8a3d;
   --sans: 'Manrope Variable', Manrope, system-ui, sans-serif;
   --mono: 'Geist Mono Variable', 'Geist Mono', ui-monospace, monospace;
   --container: 1280px;
@@ -83,7 +83,7 @@ img, svg { display: block; }
 
 /* ---------- Hero ---------- */
 .hero-wrap { padding: var(--frame); position: relative; }
-.hero { position: relative; overflow: hidden; border-radius: var(--radius-xl); min-height: 780px; height: 91vh; max-height: 920px; background: linear-gradient(90deg, #030408, var(--accent-deep), #030408); display: flex; flex-direction: column; }
+.hero { position: relative; overflow: hidden; border-radius: var(--radius-xl); min-height: 780px; height: 91vh; max-height: 920px; background: linear-gradient(90deg, #01020a, #0a2ec4, #01020a); display: flex; flex-direction: column; }
 .aurora { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .grain { position: absolute; inset: 0; pointer-events: none; opacity: .09; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E"); mix-blend-mode: overlay; }
 
@@ -310,7 +310,7 @@ img, svg { display: block; }
 #steps { position: relative; isolation: isolate; overflow-x: clip; }
 #steps::before { content: ''; position: absolute; inset: 0 -10%; z-index: -1; pointer-events: none; filter: blur(60px);
   background:
-    radial-gradient(26% 32% at 8% 30%, rgba(163, 230, 53, .2), transparent 70%),
+    radial-gradient(26% 32% at 8% 30%, rgba(255, 138, 61, .2), transparent 70%),
     radial-gradient(24% 30% at 92% 48%, rgba(59, 130, 246, .26), transparent 70%),
     radial-gradient(20% 26% at 46% 88%, rgba(168, 85, 247, .18), transparent 70%),
     radial-gradient(16% 22% at 70% 12%, rgba(34, 211, 238, .12), transparent 70%); }
@@ -350,7 +350,7 @@ img, svg { display: block; }
 .big-link > :not(.footer-mark) { position: relative; z-index: 1; }
 /* brand mark watermark in the shimmering red of the hero, peeking from the right edge */
 .footer-mark { position: absolute; z-index: 0; right: -90px; top: 50%; width: 260px; aspect-ratio: 464.67 / 737.87; translate: 0 -50%; rotate: -16deg; pointer-events: none; opacity: .16; -webkit-mask-image: linear-gradient(260deg, transparent 8%, #000 60%); mask-image: linear-gradient(260deg, transparent 8%, #000 60%); }
-.footer-mark i { position: absolute; inset: 0; background: linear-gradient(120deg, #7cc0ff, #0077ff, #0a4fd1, #9fd0ff, #0077ff) 0 0 / 300% 300%; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 464.67 737.87'%3E%3Cpath d='M284.44,0h168.98c6.19,0,11.25,5.06,11.25,11.25v715.37c0,6.19-5.06,11.25-11.25,11.25h-168.98c-6.19,0-11.25-5.06-11.25-11.25V11.25c0-6.19,5.06-11.25,11.25-11.25h0Z'/%3E%3Cpath d='M47.85,168.54l119.22-119.76c4.36-4.39,11.52-4.4,15.91-.04l182.65,181.82v270.18L47.89,184.45c-4.39-4.36-4.4-11.52-.04-15.91h0Z'/%3E%3Cpath d='M47.85,569.33l119.22,119.76c4.36,4.38,11.52,4.4,15.91.04l182.65-181.82V237.13L47.89,553.42c-4.39,4.36-4.4,11.52-.04,15.91h0Z'/%3E%3Cpath d='M0,453.43v-168.98c0-6.19,5.06-11.25,11.25-11.25h354.38v191.48H11.25c-6.19,0-11.25-5.06-11.25-11.25h0Z'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 464.67 737.87'%3E%3Cpath d='M284.44,0h168.98c6.19,0,11.25,5.06,11.25,11.25v715.37c0,6.19-5.06,11.25-11.25,11.25h-168.98c-6.19,0-11.25-5.06-11.25-11.25V11.25c0-6.19,5.06-11.25,11.25-11.25h0Z'/%3E%3Cpath d='M47.85,168.54l119.22-119.76c4.36-4.39,11.52-4.4,15.91-.04l182.65,181.82v270.18L47.89,184.45c-4.39-4.36-4.4-11.52-.04-15.91h0Z'/%3E%3Cpath d='M47.85,569.33l119.22,119.76c4.36,4.38,11.52,4.4,15.91.04l182.65-181.82V237.13L47.89,553.42c-4.39,4.36-4.4,11.52-.04,15.91h0Z'/%3E%3Cpath d='M0,453.43v-168.98c0-6.19,5.06-11.25,11.25-11.25h354.38v191.48H11.25c-6.19,0-11.25-5.06-11.25-11.25h0Z'/%3E%3C/svg%3E") center / contain no-repeat; animation: markShimmer 8s ease-in-out infinite alternate; }
+.footer-mark i { position: absolute; inset: 0; background: linear-gradient(120deg, #ffd2a8, #ff8a3d, #e8590c, #ffb070, #ff8a3d) 0 0 / 300% 300%; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 464.67 737.87'%3E%3Cpath d='M284.44,0h168.98c6.19,0,11.25,5.06,11.25,11.25v715.37c0,6.19-5.06,11.25-11.25,11.25h-168.98c-6.19,0-11.25-5.06-11.25-11.25V11.25c0-6.19,5.06-11.25,11.25-11.25h0Z'/%3E%3Cpath d='M47.85,168.54l119.22-119.76c4.36-4.39,11.52-4.4,15.91-.04l182.65,181.82v270.18L47.89,184.45c-4.39-4.36-4.4-11.52-.04-15.91h0Z'/%3E%3Cpath d='M47.85,569.33l119.22,119.76c4.36,4.38,11.52,4.4,15.91.04l182.65-181.82V237.13L47.89,553.42c-4.39,4.36-4.4,11.52-.04,15.91h0Z'/%3E%3Cpath d='M0,453.43v-168.98c0-6.19,5.06-11.25,11.25-11.25h354.38v191.48H11.25c-6.19,0-11.25-5.06-11.25-11.25h0Z'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 464.67 737.87'%3E%3Cpath d='M284.44,0h168.98c6.19,0,11.25,5.06,11.25,11.25v715.37c0,6.19-5.06,11.25-11.25,11.25h-168.98c-6.19,0-11.25-5.06-11.25-11.25V11.25c0-6.19,5.06-11.25,11.25-11.25h0Z'/%3E%3Cpath d='M47.85,168.54l119.22-119.76c4.36-4.39,11.52-4.4,15.91-.04l182.65,181.82v270.18L47.89,184.45c-4.39-4.36-4.4-11.52-.04-15.91h0Z'/%3E%3Cpath d='M47.85,569.33l119.22,119.76c4.36,4.38,11.52,4.4,15.91.04l182.65-181.82V237.13L47.89,553.42c-4.39,4.36-4.4,11.52-.04,15.91h0Z'/%3E%3Cpath d='M0,453.43v-168.98c0-6.19,5.06-11.25,11.25-11.25h354.38v191.48H11.25c-6.19,0-11.25-5.06-11.25-11.25h0Z'/%3E%3C/svg%3E") center / contain no-repeat; animation: markShimmer 8s ease-in-out infinite alternate; }
 @keyframes markShimmer { to { background-position: 100% 100%; } }
 @media (max-width: 1023px) { .footer-mark { width: 190px; right: -70px; } }
 @media (max-width: 767px) { .footer-mark { width: 130px; right: -52px; } }
@@ -601,12 +601,12 @@ img, svg { display: block; }
 .is-reverse .reviews-track { animation-direction: reverse; animation-duration: 80s; }
 .reviews-set { display: flex; flex: none; gap: 16px; padding-right: 16px; }
 .review { position: relative; display: flex; flex-direction: column; gap: 16px; width: 360px; padding: 24px; border-radius: var(--radius-lg); overflow: hidden; isolation: isolate; background: #111; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .04); }
-.review.is-red { background: radial-gradient(70% 90% at var(--gx, 80%) var(--gy, 100%), rgba(163, 230, 53, .42), rgba(54, 83, 20, .25) 45%, transparent 75%), #0a0c10; }
+.review.is-red { background: radial-gradient(70% 90% at var(--gx, 80%) var(--gy, 100%), rgba(255, 138, 61, .42), rgba(122, 45, 8, .25) 45%, transparent 75%), #0a0c10; }
 .review.is-grey { background: radial-gradient(90% 120% at 0% 0%, rgba(120, 120, 128, .55), rgba(70, 70, 76, .25) 45%, transparent 80%), #0e0e0f; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08); }
 .review.is-grey p { color: rgba(255, 255, 255, .82); }
 .review.is-grey .review-who span { color: rgba(255, 255, 255, .6); }
 .review.is-grey .review-quote { color: rgba(255, 255, 255, .14); }
-.review-quote { color: rgba(163, 230, 53, .35); }
+.review-quote { color: rgba(255, 138, 61, .35); }
 .review-quote { position: absolute; top: 14px; right: 18px; font-size: 36px; line-height: 1; font-weight: 600; color: rgba(255, 255, 255, .08); pointer-events: none; }
 .review-who { display: flex; align-items: center; gap: 12px; }
 .review-who img { width: 48px; height: 48px; border-radius: 50%; flex: none; background: #151515; }
@@ -749,7 +749,7 @@ img, svg { display: block; }
 .ava-stack { display: flex; flex: none; }
 .ava-stack img { width: 40px; height: 40px; border-radius: 50%; background: #151515; box-shadow: 0 0 0 3px var(--stack-bg, #0a0c10); }
 .ava-stack img + img { margin-left: -10px; }
-.side-cta { display: grid; gap: 8px; padding: 24px; border-radius: var(--radius-lg); background: radial-gradient(90% 90% at 100% 100%, rgba(163, 230, 53, .38), rgba(54, 83, 20, .2) 50%, transparent 80%), #0a0c10; }
+.side-cta { display: grid; gap: 8px; padding: 24px; border-radius: var(--radius-lg); background: radial-gradient(90% 90% at 100% 100%, rgba(255, 138, 61, .38), rgba(122, 45, 8, .2) 50%, transparent 80%), #0a0c10; }
 .side-cta .ava-stack { margin-bottom: 8px; }
 .side-cta-title { font-size: 18px; line-height: 24px; font-weight: 600; }
 .side-cta-text { font: 300 13px/18px var(--mono); color: rgba(255, 255, 255, .65); }
@@ -859,7 +859,7 @@ img, svg { display: block; }
 .prose .post-timeline { position: relative; display: grid; gap: 0; margin-block: 28px; }
 .prose .post-timeline > li { padding: 0 0 24px 40px; }
 .prose .post-timeline > li::before { content: ''; left: 4px; top: 6px; width: 14px; height: 14px; border-radius: 50%; background: #2aabee; box-shadow: 0 0 0 5px rgba(42, 171, 238, .18); }
-.prose .post-timeline > li:nth-child(even)::before { background: var(--accent-2); box-shadow: 0 0 0 5px rgba(163, 230, 53, .16); }
+.prose .post-timeline > li:nth-child(even)::before { background: var(--accent-2); box-shadow: 0 0 0 5px rgba(255, 138, 61, .16); }
 .prose .post-timeline > li::after { content: ''; position: absolute; left: 10px; top: 26px; bottom: 0; width: 2px; background: var(--line); }
 .prose .post-timeline > li:last-child { padding-bottom: 0; }
 .prose .post-timeline > li:last-child::after { display: none; }
@@ -934,5 +934,5 @@ img, svg { display: block; }
 .works-more-btn:hover svg { transform: translate(2px, -2px); }
 .works-more-btn:focus-visible { outline: 2px solid rgba(255, 255, 255, .55); outline-offset: 3px; }
 @media (max-width: 767px) { .works-more { margin-top: 32px; } }
-/* Second accent (lime) lives in its own zones: features glow, reviews, article side CTA. Never mixed with blue in one gradient. */
-#reviews-title .red-grad { background-image: linear-gradient(100deg, #d9f99d 0%, #a3e635 35%, #65a30d 60%, #bef264 85%, #a3e635 100%); }
+/* Second accent (orange) lives in its own zones: features glow, reviews, article side CTA. Never mixed with blue in one gradient. */
+#reviews-title .red-grad { background-image: linear-gradient(100deg, #ffd2a8 0%, #ff8a3d 35%, #e8590c 60%, #ffb070 85%, #ff8a3d 100%); }

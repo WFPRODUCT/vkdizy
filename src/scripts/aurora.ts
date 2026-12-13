@@ -13,7 +13,7 @@ float noise(vec2 v){
  return 130.*dot(m,vec3(a.x*x0.x+h.x*x0.y,a.y*x12.x+h.y*x12.y,a.z*x12.z+h.z*x12.w));
 }
 void main(){vec2 uv=gl_FragCoord.xy/resolution;
- vec3 a=mix(vec3(11.,47.,122.),vec3(24.,96.,255.),blue)/255.,b=mix(mix(vec3(3.,4.,8.),vec3(8.,32.,96.),narrow),mix(vec3(2.,3.,8.),vec3(14.,62.,210.),narrow),blue)/255.,c=mix(vec3(10.,40.,112.),vec3(18.,80.,235.),blue)/255.;
+ vec3 a=mix(vec3(0.,62.,235.),vec3(24.,96.,255.),blue)/255.,b=mix(mix(vec3(1.,2.,10.),vec3(4.,24.,120.),narrow),mix(vec3(2.,3.,8.),vec3(14.,62.,210.),narrow),blue)/255.,c=mix(vec3(14.,48.,215.),vec3(18.,80.,235.),blue)/255.;
  vec3 ramp=uv.x<.5?mix(a,b,uv.x*2.):mix(b,c,(uv.x-.5)*2.);
  float height=exp(noise(vec2(uv.x*2.+time*.1,time*.25))*.5);
  float intensity=.6*(uv.y*3.5-height+.2);
