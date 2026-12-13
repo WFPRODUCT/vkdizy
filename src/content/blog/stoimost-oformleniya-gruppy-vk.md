@@ -47,7 +47,7 @@ faq:
 
 У нас оформление начинается от 2500 ₽, а точную стоимость мы называем до начала работы, когда понятен состав. Срок — 1–3 дня после согласования идеи.
 
-<div class="post-cta"><p>Напишите, что нужно, и мы назовём цену до начала работы</p><a href="https://t.me/wf_product" target="_blank" rel="noopener">Узнать стоимость</a></div>
+<div class="post-cta"><p>Напишите, что нужно, и мы назовём цену до начала работы</p><a href="https://t.me/wf_product" target="_blank" rel="noopener"><span class="t-long-xs">Узнать стоимость</span><span class="t-short-xs">Узнать цену</span></a></div>
 
 ## Шаблон, конструктор или дизайнер
 

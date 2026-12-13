@@ -50,7 +50,7 @@ faq:
 
 <div class="post-compare"><div class="is-bad"><b><img src="/emoji/sm/cross-mark_274c.webp" width="18" height="18" alt="" loading="lazy">Не работает</b><p>Фото с общего плана: лицо не разглядеть</p><p>Название мелким шрифтом в три строки</p><p>Логотип впритык к краю: обрежется кругом</p><p>Цвет, как у всех конкурентов</p></div><div class="is-good"><b><img src="/emoji/sm/check-mark-button_2705.webp" width="18" height="18" alt="" loading="lazy">Работает</b><p>Один крупный образ</p><p>Контраст со светлой и тёмной темой</p><p>Поля вокруг знака</p><p>Цвета обложки и меню</p></div></div>
 
-<div class="post-cta"><p>Сделаем аватарку и обложку в одном стиле за 1–3 дня</p><a href="https://t.me/wf_product" target="_blank" rel="noopener">Заказать оформление</a></div>
+<div class="post-cta"><p>Сделаем аватарку и обложку в одном стиле за 1–3 дня</p><a href="https://t.me/wf_product" target="_blank" rel="noopener"><span class="t-long-xs">Заказать оформление</span><span class="t-short-xs">Заказать</span></a></div>
 
 ## Аватарка и обложка вместе
 

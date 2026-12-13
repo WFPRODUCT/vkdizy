@@ -52,7 +52,7 @@ const end = word(tail, 'w grad');
       </script>
       <p class="hero-intro">{site.intro}</p>
       <div class="hero-actions">
-        <a class="btn btn-light" href={brand.telegram} target="_blank" rel="noopener" data-glow><SocialIcon name="tg-badge" class="tg-badge" />{copy.cta}<i class="glow"></i></a>
+        <a class="btn btn-light" href={brand.telegram} target="_blank" rel="noopener" data-glow><SocialIcon name="tg-badge" class="tg-badge" /><span class="t-long">{copy.cta}</span><span class="t-short">{'ctaShort' in copy ? (copy as any).ctaShort : 'Заказать'}</span><i class="glow"></i></a>
         <a class="btn btn-ghost" href="/#works" data-glow>Смотреть работы<i class="glow"></i></a>
       </div>
       <a class="hero-proof" href="#works" aria-label={copy.proof.aria}>

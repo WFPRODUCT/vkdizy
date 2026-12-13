@@ -89,7 +89,7 @@ faq:
 
 Не загружайте в виджеты файлы больше 1000×1000 px и тяжелее 2 МБ. Как добавить виджет и какой выбрать, читайте в статье [виджеты ВК для сообщества](/blog/vidzhety-vk/).
 
-<div class="post-cta"><p>Подготовим все картинки для группы в нужных размерах и одном стиле</p><a href="https://t.me/wf_product" target="_blank" rel="noopener">Заказать оформление</a></div>
+<div class="post-cta"><p>Подготовим все картинки для группы в нужных размерах и одном стиле</p><a href="https://t.me/wf_product" target="_blank" rel="noopener"><span class="t-long-xs">Заказать оформление</span><span class="t-short-xs">Заказать</span></a></div>
 
 ## Статьи, ссылки и альбомы
 

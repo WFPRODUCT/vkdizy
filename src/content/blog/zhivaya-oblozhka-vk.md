@@ -73,7 +73,7 @@ faq:
 <li><b>Проверьте на телефоне</b>Посмотрите и свёрнутый, и развёрнутый вид.</li>
 </ol>
 
-<div class="post-cta"><p>Сделаем живую и обычную обложку в одном стиле</p><a href="https://t.me/wf_product" target="_blank" rel="noopener">Заказать оформление</a></div>
+<div class="post-cta"><p>Сделаем живую и обычную обложку в одном стиле</p><a href="https://t.me/wf_product" target="_blank" rel="noopener"><span class="t-long-xs">Заказать оформление</span><span class="t-short-xs">Заказать</span></a></div>
 
 ## Живая обложка не заменяет обычную
 

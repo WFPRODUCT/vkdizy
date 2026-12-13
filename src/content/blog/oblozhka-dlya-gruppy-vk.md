@@ -73,7 +73,7 @@ faq:
 
 Точные размеры и схема безопасной зоны — в статье [размер обложки для группы ВК](/blog/razmer-oblozhki-vk/). Если хотите, чтобы обложка двигалась в приложении, посмотрите про [живую обложку ВК](/blog/zhivaya-oblozhka-vk/).
 
-<div class="post-cta"><p>Сделаем обложку под вашу нишу за 1–3 дня</p><a href="https://t.me/wf_product" target="_blank" rel="noopener">Заказать обложку</a></div>
+<div class="post-cta"><p>Сделаем обложку под вашу нишу за 1–3 дня</p><a href="https://t.me/wf_product" target="_blank" rel="noopener"><span class="t-long-xs">Заказать обложку</span><span class="t-short-xs">Заказать</span></a></div>
 
 ## Частые ошибки
 

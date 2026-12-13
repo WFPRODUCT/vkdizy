@@ -65,7 +65,7 @@ faq:
 <li><b>Расставьте порядок</b>Самое важное — первым: обычно услуги или каталог.</li>
 </ol>
 
-<div class="post-cta"><p>Нарисуем меню в одном стиле с обложкой и аватаркой</p><a href="https://t.me/wf_product" target="_blank" rel="noopener">Заказать оформление</a></div>
+<div class="post-cta"><p>Нарисуем меню в одном стиле с обложкой и аватаркой</p><a href="https://t.me/wf_product" target="_blank" rel="noopener"><span class="t-long-xs">Заказать оформление</span><span class="t-short-xs">Заказать</span></a></div>
 
 ## Как сделать меню красивым
 
