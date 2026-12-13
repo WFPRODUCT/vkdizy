@@ -11,4 +11,6 @@ os.makedirs('public/covers', exist_ok=True)
 for n, (i, *box) in B.items():
   im = Image.open(os.path.join(src, fs[i])).convert('RGB').crop(tuple(box))
   w = 720; im.resize((w, round(im.height * w / im.width)), Image.LANCZOS).save(f'public/covers/{n}.webp', 'WEBP', quality=82, method=6)
+  # small copy for the hero capsule
+  im.resize((360, round(im.height * 360 / im.width)), Image.LANCZOS).save(f'public/covers/{n}-sm.webp', 'WEBP', quality=80, method=6)
   print(n, im.size)

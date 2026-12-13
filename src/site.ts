@@ -99,9 +99,13 @@ export const works = {
   title: 'Примеры оформления групп ВК',
   accent: 'групп ВК', // part of the title shown in the blue gradient, on its own line
   // the device mock on the blue promo card: 'vk' = phone with a VK community page (src/components/showcase)
-  showcase: 'vk',
+  showcase: 'grid',
   // portfolio tile shape: 'circle' for avatars, 'square' for layouts and covers
   shape: 'square',
+  // hero capsule: 'covers' = covers from works.groups take turns; omit for round avatars
+  capsule: 'covers',
+  // how many works are shown before «Показать все работы»; omit to show all
+  initial: 8,
   text: 'Нажмите на любую работу и представьте на её месте свою группу. Оформим так же ярко под вашу тему.',
   items: [
     { file: 'apgreyd-istoriy', name: 'Апгрейд историй' },
